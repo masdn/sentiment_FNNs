@@ -1,0 +1,2 @@
+timestamp,ngram_range,stop_words,tokenizer,use_idf,norm,penalty,C,fit_time,train_accuracy,test_accuracy
+2026-04-10 12:46:41,"(1, 1)",None,tokenizer,True,l2,l2,10.0,3.458453893661499,0.98405,0.9042
